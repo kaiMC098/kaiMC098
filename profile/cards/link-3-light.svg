@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280" height="110" viewBox="0 0 280 110" role="img" aria-label="link-3">
+<defs><style>@font-face{font-family:'JetBrainsMono';src:url(data:font/woff2;base64,d09GMgABAAAAAAV8ABAAAAAACowAAAUhAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhyBBgZgP1NUQVRMAHQRCAqIOIZ6CyIAATYCJANABCAFhEYHIAwHG5QIUdTNyWkZsi8SbFOtHfoDNCUlZRiMOe6i+d+CjUVr3NvMMMYDvU3z/b+yxt41HesAmKWED8oQQZX6CNpQBdRlIrPby0oqTsgTqBhssyj/3QGGrkl6ugra7EYddBkfSQOGTezvFfXwaU4Jjn8RDIlqu+6267s6NL1N11AynsOAZ0IhL41aK9Q7JUABC0g43xtV0IZv/2AP9ED8CrU7BmqBzz6hgGpAlBMkggp5QaUqQbVqQUCqlVbCpCmzFqmUg7IgIDXMAnHk7A671h/ao1ZBWLRgZjvpLELUIRAuiuvX7zqk8a69G3ep5YjqgKjF8SZXMITSFK2RNj1KTTUjx0eJvFxcFr9GBfFcnsZM5fCwxoAwjkgVjzc4dsYEfK+dQ8l//yvWA0OvdsJz/yaxS7yDdiqEI0M0pqjTq45u3XYoYPuh9btCnaCxnEQQQ/0REB8v5OPXEJcRfwMRCRpLBKDXr0Nj9RI57Uy20HqbbbfbPofK0gObSLt2NPKeFz3vGZ+/pzxeAIU/UVYdqAft0ICwjPACKKDxTKdIXWWIuq4Mn0Co7tk6a1bbIk3ruhVqGzUsVGcVNaqRY9efezc6ZEXLzksotSFLLGYo+c3b2eK0dNNzQ7EOXnzdFPXa4nP9hSwLJdZchXTKdjENac+iLjnvIVhJUpymK5QGGnpkS0KWG0Wi3K64KZ4jLWGfxHWqm/K8obfMrl1bOcG+NMNQUqyJmZqZyrItVyxZJqsIA91KwtMGZIVMYkyTUk7PJfPiOQRXXh7S9e7pYivPgWqU2zqyoO0ljcWY2RrSgIcbp8+BnYvOcSitLMPsxe3eaDu+CmXL45/vPPdtKH2n/+/fKH697M6nu0c+FgJtHyN35w2qZjoQZ6g5PaBAGNRLr85nxxe2KJsNUSkJrXeBLN98IO97ejICg8aJkeUdS1pVzfqInIQ3+eG8/6rFSCuQ+tX2jb5jhOlxuWiubHajNzsTDlUya2nCEbXsfiOShpykr3X57dRVkPevWkCjltz6jVE5Qyyg37cuvOfJ03dObO+6nzhX0OoHOPDmQA4AqBGbg9R5/aopAomxUDfHD7O4kSymS3kzdvkobg49QfDPV09pFY2MHqwBhVrENv8Fsw48T3xtf9vzNw/4DZFMTkuQV+/v7z3WM9Bztt+8i4vXnN9n6PgUwCZKBl60a07CeD71eM+zLZdaW3Za7a14ttVia2tQRM366DJHMuT2qCU3rpdJCmOu6t7U5GoBYFZjfTJNnpyrUQvrcvsfeerMU1eTq/WD4N395A9DkwsN3wpNn1tPclKmQDQVGH97Jtdr7+jo40DtjLbJ3thw0bTf1FHZO3uqrFfqctm+/7JL/C1iF6XIq2tYlhQxi83okzR8TD7ikNyuy/s7a+tG/QtRmSS/wt0rrz5J7n/n0l9alnexb9IQeREE/iR7XDZC+/+eFQKvUB+XWUENy0IYDsPIUzhnQUsYBLOhJ7zxm+COgHo9RU3FrdX1izLnkAi5KnwdlDho5Ucc1bqBE6M8iXN62YMrtLCIlddDD7ZAtTY4r1JTXKda+hXqpVigKXAQby2HWAoBBRb1xCiClNtgclAKUbzMXuAFAzKMULCQ1AOTyqixnwIgMyAgELcBlQsYBTYLjwdaHj5em/3A4ZUgaqRPVF7VBISBPooWsDmuvJdEKtAYgu5FVchJQTrLNLZlIBdrgYVZP+SmRqsL2JD9+xeNDlh29NxURyFPtjIzlSeo/DyU738/dxEA) format('woff2');font-weight:100 900}
+.t{font-family:'JetBrainsMono',monospace;font-weight:700}
+
+@keyframes sqPop{
+  0%{opacity:0}5%{opacity:1}75%{opacity:1}80%{opacity:0}88%{opacity:0}95%{opacity:1}100%{opacity:1}
+}
+@keyframes fxIn{
+  0%{opacity:0}8%{opacity:1}78%{opacity:1}82%{opacity:0}90%{opacity:1}100%{opacity:1}
+}
+@keyframes flipIn{
+  0%{transform:scaleX(0)}6%{transform:scaleX(1)}76%{transform:scaleX(1)}80%{transform:scaleX(0)}88%{transform:scaleX(0)}94%{transform:scaleX(1)}100%{transform:scaleX(1)}
+}
+@keyframes drawStroke{
+  0%{stroke-dashoffset:620}20%{stroke-dashoffset:0}78%{stroke-dashoffset:0}86%{stroke-dashoffset:620}100%{stroke-dashoffset:620}
+}
+@keyframes sweepX{
+  0%{transform:translateX(-260px)}22%{transform:translateX(660px)}100%{transform:translateX(660px)}
+}
+.sq{opacity:1;animation:sqPop 12s infinite both;animation-delay:var(--d,0ms)}
+.fx{opacity:1;animation:fxIn 12s infinite both;animation-delay:var(--d,0ms)}
+.flip{transform-box:fill-box;transform-origin:center;animation:flipIn 12s infinite both;animation-delay:var(--d,0ms)}
+.branch{stroke-dasharray:620;stroke-dashoffset:620;animation:drawStroke 12s infinite both;animation-delay:var(--d,0ms)}
+.sweep{animation:sweepX 12s infinite both}
+@media (prefers-reduced-motion:reduce){
+  .sq,.fx,.flip,.branch{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}
+  .sweep{display:none}
+}
+
+</style></defs>
+<rect x="1" y="1" width="278" height="108" rx="18" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<svg x="24" y="26" width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#9A0B10" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="flip" style="--d:0ms"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg><text x="80" y="56" class="t fx" font-size="18" text-anchor="start" fill="#1E0B0C" style="--d:0ms">Email</text><text x="240" y="44" class="t" font-size="12" text-anchor="end" fill="#7A5E5A" style="--d:0ms">Sample data</text><rect x="80" y="78" width="14" height="14" rx="3" fill="#F7C6BF" class="sq" style="--d:0ms"/><rect x="98" y="78" width="14" height="14" rx="3" fill="#F7C6BF" class="sq" style="--d:5ms"/><rect x="116" y="78" width="14" height="14" rx="3" fill="#F7C6BF" class="sq" style="--d:10ms"/><rect x="134" y="78" width="14" height="14" rx="3" fill="#9A0B10" class="sq" style="--d:15ms"/>
+</svg>

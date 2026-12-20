@@ -1,0 +1,64 @@
+{
+  "githubUsername": "kaiMC098",
+  "headerName": "Ellen joe",
+  "role": "pory hub",
+  "location": "pory hub",
+  "photo": "profile/assets/ellen.jpg",
+  "about": [
+    "Minecraft Java Launcher for Android."
+  ],
+  "stack": [
+    { "name": "Kotlin", "icon": "siKotlin" },
+    { "name": "Java", "icon": "line-java" },
+    { "name": "Android", "icon": "siAndroid" },
+    { "name": "Gradle", "icon": "siGradle" },
+    { "name": "C++", "icon": "siCplusplus" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "GitHub", "icon": "siGithub" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Vite", "icon": "siVite" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Linux", "icon": "siLinux" },
+    { "name": "Modrinth", "icon": "siModrinth" },
+    { "name": "OpenGL", "icon": "siOpengl" },
+    { "name": "JSON", "icon": "siJson" }
+  ],
+  "projects": [
+    {
+      "name": "ellen-joe-launcher",
+      "url": "https://github.com/kaiMC098/ellen-joe-launcher",
+      "description": "A Minecraft Java Edition launcher for Android with a dark glass UI inspired by Ellen Joe.",
+      "language": "Kotlin",
+      "tags": ["Android", "Minecraft", "Modrinth"]
+    },
+    {
+      "name": "amber-ui-kit",
+      "url": "https://github.com/kaiMC098/amber-ui-kit",
+      "description": "A reusable glassmorphic UI kit for landscape Android launchers.",
+      "language": "Kotlin",
+      "tags": ["Android", "UI", "Compose"]
+    },
+    {
+      "name": "modrinth-sync",
+      "url": "https://github.com/kaiMC098/modrinth-sync",
+      "description": "A tiny CLI that syncs mods, shaders and resource packs from Modrinth.",
+      "language": "TypeScript",
+      "tags": ["CLI", "Node.js", "Modrinth"]
+    },
+    {
+      "name": "pixel-avatar",
+      "url": "https://github.com/kaiMC098/pixel-avatar",
+      "description": "Turns any avatar into square-grid pixel art for GitHub profile cards.",
+      "language": "JavaScript",
+      "tags": ["SVG", "Art", "Node.js"]
+    }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "https://instagram.com/ellenjoe", "icon": "siInstagram" },
+    { "label": "GitHub", "url": "https://github.com/kaiMC098", "icon": "siGithub" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ellenjoe", "icon": "line-linkedin" },
+    { "label": "Email", "url": "mailto:hello@example.com", "icon": "line-email" }
+  ]
+}
