@@ -45,6 +45,20 @@ const query = /* GraphQL */ `
           }
         }
       }
+      recent: repositories(first: 6, orderBy: { field: PUSHED_AT, direction: DESC }) {
+        nodes {
+          name
+          defaultBranchRef {
+            target {
+              ... on Commit {
+                history(first: 3) {
+                  nodes { messageHeadline abbreviatedOid committedDate }
+                }
+              }
+            }
+          }
+        }
+      }
       contributionsCollection(from: $from, to: $to) {
         totalCommitContributions
         totalPullRequestContributions
@@ -53,14 +67,6 @@ const query = /* GraphQL */ `
           totalContributions
           weeks {
             contributionDays { date contributionCount }
-          }
-        }
-        commitContributionsByRepository(maxRepositories: 10) {
-          contributions(first: 8) {
-            nodes {
-              occurredAt
-              commit { message abbreviatedOid }
-            }
           }
         }
       }
@@ -143,12 +149,12 @@ try {
     .slice(0, 6);
 
   const seen = new Set();
-  const commits = user.contributionsCollection.commitContributionsByRepository
-    .flatMap((group) => group.contributions.nodes)
+  const commits = user.recent.nodes
+    .flatMap((repo) => repo.defaultBranchRef?.target?.history?.nodes ?? [])
     .map((node) => ({
-      hash: node.commit.abbreviatedOid,
-      message: node.commit.message.split('\n')[0].trim(),
-      date: shortDate(node.occurredAt),
+      hash: node.abbreviatedOid,
+      message: node.messageHeadline.trim(),
+      date: shortDate(node.committedDate),
     }))
     .filter((commit) => {
       if (seen.has(commit.hash)) return false;
